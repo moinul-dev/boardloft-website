@@ -153,3 +153,6 @@ footer{border-top:1px solid var(--line);padding:38px 0;background:var(--bg2)}
   .key-row{flex-direction:column;align-items:flex-start;gap:8px}
   .perm-table th,.perm-table td{padding:11px 12px}
 }
+/*mobile-fix-batch4: hero glow must not widen layout viewport on phones*/
+.hero{overflow:hidden}
+html,body{overflow-x:clip}
