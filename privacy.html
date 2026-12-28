@@ -6,27 +6,28 @@
 <title>BoardLoft Privacy Policy — 100% Local, No Tracking</title>
 <meta name="description" content="BoardLoft privacy policy: all bookmark data is stored locally in your browser. No account, no tracking, no analytics, no ads. Permissions explained.">
 <meta name="robots" content="index, follow">
-<link rel="canonical" href="https://boardloft.pages.dev/privacy">
+<link rel="canonical" href="https://boardloft.moinulstudio.xyz/privacy">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BoardLoft">
 <meta property="og:title" content="BoardLoft Privacy Policy — 100% Local, No Tracking">
 <meta property="og:description" content="BoardLoft stores everything locally in your browser. No account, no tracking, no ads.">
-<meta property="og:url" content="https://boardloft.pages.dev/privacy">
-<meta property="og:image" content="https://boardloft.pages.dev/og-image.png">
+<meta property="og:url" content="https://boardloft.moinulstudio.xyz/privacy">
+<meta property="og:image" content="https://boardloft.moinulstudio.xyz/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0a0f1e">
+<meta name="theme-color" content="#f3e7d3">
 <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+<script>(function(){try{var t=localStorage.getItem('boardloft-theme');if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='light';}})();</script>
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "BoardLoft Privacy Policy",
-  "url": "https://boardloft.pages.dev/privacy",
+  "url": "https://boardloft.moinulstudio.xyz/privacy",
   "description": "BoardLoft privacy policy: all bookmark data is stored locally in your browser. No account, no tracking, no analytics, no ads.",
-  "isPartOf": { "@type": "WebSite", "name": "BoardLoft", "url": "https://boardloft.pages.dev/" },
-  "author": { "@type": "Organization", "name": "Moinul Studio", "url": "https://moinul-studio.pages.dev" }
+  "isPartOf": { "@type": "WebSite", "name": "BoardLoft", "url": "https://boardloft.moinulstudio.xyz/" },
+  "author": { "@type": "Organization", "name": "Moinul Studio", "url": "https://moinulstudio.xyz" }
 }
 </script>
 </head>
@@ -46,6 +47,7 @@
     <div class="nav-cta">
       <a class="btn btn-ghost btn-sm" href="https://github.com/moinul-dev/boardloft" target="_blank" rel="noopener">GitHub</a>
     </div>
+    <button class="theme-btn" id="themeBtn" type="button" aria-pressed="false" title="Light / dark loft">Dark</button>
     <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
   <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
@@ -117,7 +119,7 @@
     <p>If BoardLoft's data practices ever change, this page will be updated and the date above revised before the change takes effect in a release.</p>
 
     <h2>Contact</h2>
-    <p>Questions about this policy? BoardLoft is built by <a href="https://moinul-studio.pages.dev" target="_blank" rel="noopener">Moinul Studio</a>. You can also open an issue on the <a href="https://github.com/moinul-dev/boardloft" target="_blank" rel="noopener">BoardLoft GitHub repository</a>.</p>
+    <p>Questions about this policy? BoardLoft is built by <a href="https://moinulstudio.xyz" target="_blank" rel="noopener">Moinul Studio</a>. You can also open an issue on the <a href="https://github.com/moinul-dev/boardloft" target="_blank" rel="noopener">BoardLoft GitHub repository</a>.</p>
 
     <p style="margin-top:36px"><a class="btn btn-ghost" href="index.html">← Back to BoardLoft home</a></p>
   </div>
@@ -132,9 +134,10 @@
       <a href="privacy">Privacy Policy</a>
       <a href="https://github.com/moinul-dev/boardloft" target="_blank" rel="noopener">GitHub</a>
     </nav>
-    <p>© 2026 BoardLoft · Built by <a href="https://moinul-studio.pages.dev" target="_blank" rel="noopener">Moinul Studio</a></p>
+    <p>© 2026 BoardLoft · Built by <a href="https://moinulstudio.xyz" target="_blank" rel="noopener">Moinul Studio</a></p>
   </div>
 </footer>
 <script src="app.js" defer></script>
+<script>(function(){var b=document.getElementById('themeBtn');if(!b)return;function paint(){var d=document.documentElement.dataset.theme==='dark';b.textContent=d?'Light':'Dark';b.setAttribute('aria-pressed',d?'false':'true');}b.addEventListener('click',function(){var n=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('boardloft-theme',n);}catch(e){}paint();});paint();})();</script>
 </body>
 </html>
